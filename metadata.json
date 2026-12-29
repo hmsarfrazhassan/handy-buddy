@@ -1,0 +1,6 @@
+{
+  "name": "Handy Buddy",
+  "description": "Reliable handyman, plumbing, electrical, carpentry, and home maintenance services with upfront pricing and online booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
